@@ -30,8 +30,6 @@ jobs:
 
       - name: Configure Gradle cache
         uses: gradle/actions/setup-gradle@v4
-        with:
-          build-root-directory: localmart
 
       - name: Create app environment file
         env:
