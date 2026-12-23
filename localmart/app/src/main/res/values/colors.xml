@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="localmart_teal">#FF0F766E</color>
+    <color name="localmart_teal_dark">#FF0B4F4A</color>
+    <color name="localmart_amber">#FFF59E0B</color>
+    <color name="localmart_surface">#FFF8FAF9</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

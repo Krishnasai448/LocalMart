@@ -1,0 +1,160 @@
+<resources>
+    <string name="app_name">LocalMart</string>
+    <string name="app_tagline">Buy Nearby. Sell Easily. Connect Locally.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_sell">Sell</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common -->
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_share">Share</string>
+    <string name="action_report">Report</string>
+    <string name="action_block">Block</string>
+    <string name="action_unblock">Unblock</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_send">Send</string>
+    <string name="action_done">Done</string>
+    <string name="action_continue">Continue</string>
+    <string name="loading">Loading…</string>
+    <string name="currency_symbol">₹</string>
+    <string name="negotiable">Negotiable</string>
+    <string name="verified_seller">Verified</string>
+    <string name="offline_banner">Showing cached items. Connect to refresh.</string>
+
+    <!-- Backend setup state -->
+    <string name="setup_required_title">Connect your free Supabase backend</string>
+    <string name="setup_required_body">LocalMart uses your own free Supabase PostgreSQL database, Auth, Storage, and Realtime chat — with zero hardcoded demo data. Add SUPABASE_URL and SUPABASE_ANON_KEY in AI Studio Secrets (or .env) and run the SQL migration to go live.</string>
+    <string name="setup_step_1">1. Create a free project at supabase.com (no credit card needed).</string>
+    <string name="setup_step_2">2. Run supabase/migrations/001_localmart_schema.sql in the SQL Editor.</string>
+    <string name="setup_step_3">3. Add SUPABASE_URL and SUPABASE_ANON_KEY to Secrets and rebuild.</string>
+
+    <!-- Home & discovery -->
+    <string name="search_placeholder">Search mobiles, bikes, furniture…</string>
+    <string name="location_anywhere">Anywhere</string>
+    <string name="location_picker_title">Choose your location</string>
+    <string name="location_use_gps">Use current GPS location</string>
+    <string name="location_manual_title">Or enter area manually</string>
+    <string name="location_permission_rationale">LocalMart uses your location only to calculate approximate distances to nearby items. Your exact address is never shared publicly.</string>
+    <string name="location_permission_allow">Allow location</string>
+    <string name="location_permission_skip">Browse without GPS</string>
+    <string name="section_categories">Browse Categories</string>
+    <string name="section_nearby">Nearby Finds</string>
+    <string name="section_recent">Recently Added</string>
+    <string name="section_recommended">Picked For You</string>
+    <string name="section_recently_viewed">Recently Viewed</string>
+    <string name="see_all">See all</string>
+    <string name="empty_listings_title">No listings found</string>
+    <string name="empty_listings_body">Try widening your distance, clearing filters, or be the first to post an item nearby.</string>
+    <string name="view_grid">Grid view</string>
+    <string name="view_list">List view</string>
+
+    <!-- Filters -->
+    <string name="filters_title">Search &amp; Filters</string>
+    <string name="filter_price_range">Price range</string>
+    <string name="filter_min_price">Min (₹)</string>
+    <string name="filter_max_price">Max (₹)</string>
+    <string name="filter_condition">Condition</string>
+    <string name="filter_distance">Distance</string>
+    <string name="filter_sort_by">Sort by</string>
+    <string name="filter_negotiable_only">Negotiable price only</string>
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_price_low">Lowest price</string>
+    <string name="sort_price_high">Highest price</string>
+    <string name="sort_distance">Nearest first</string>
+
+    <!-- Sell -->
+    <string name="sell_title">Post a Listing</string>
+    <string name="sell_edit_title">Edit Listing</string>
+    <string name="sell_photos_label">Photos (up to 8)</string>
+    <string name="sell_add_gallery">Gallery</string>
+    <string name="sell_add_camera">Camera</string>
+    <string name="sell_photo_hint">First photo is your cover image. Photos are compressed locally to save data and stay within free storage.</string>
+    <string name="sell_field_title">Product title *</string>
+    <string name="sell_field_category">Category *</string>
+    <string name="sell_field_subcategory">Subcategory (optional)</string>
+    <string name="sell_field_description">Description *</string>
+    <string name="sell_field_price">Price (₹) *</string>
+    <string name="sell_field_condition">Condition *</string>
+    <string name="sell_field_brand">Brand (optional)</string>
+    <string name="sell_field_state">State *</string>
+    <string name="sell_field_city">City *</string>
+    <string name="sell_field_locality">Area / locality *</string>
+    <string name="sell_contact_pref">Contact preference</string>
+    <string name="sell_save_draft">Save Draft</string>
+    <string name="sell_publish">Publish Listing</string>
+    <string name="sell_publishing">Publishing…</string>
+    <string name="sell_success_title">Your listing is live!</string>
+    <string name="sell_success_body">Neighbors can now discover your item and chat with you safely.</string>
+    <string name="sell_sign_in_prompt">Sign in or create a free account to publish listings.</string>
+
+    <!-- Product details -->
+    <string name="detail_description">Description</string>
+    <string name="detail_details">Item Details</string>
+    <string name="detail_seller">Seller</string>
+    <string name="detail_other_listings">More from this seller</string>
+    <string name="detail_chat_seller">Chat with Seller</string>
+    <string name="detail_call_seller">Call Seller</string>
+    <string name="detail_sold_badge">SOLD</string>
+    <string name="detail_safety_tip">Meet in a public place and inspect the item before paying.</string>
+    <string name="report_title">Report listing</string>
+    <string name="report_hint">Tell us why this listing may violate community guidelines…</string>
+    <string name="report_submitted">Report submitted. Thank you for keeping LocalMart safe.</string>
+
+    <!-- Chats -->
+    <string name="chats_title">Messages</string>
+    <string name="chats_empty_title">No conversations yet</string>
+    <string name="chats_empty_body">Message a seller from any product page to ask questions or arrange a local pickup.</string>
+    <string name="chat_message_hint">Type a message…</string>
+    <string name="chat_blocked_notice">You have blocked this user.</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">Welcome to LocalMart</string>
+    <string name="auth_welcome_subtitle">Buy nearby, sell easily, and connect safely with people around you — 100% free.</string>
+    <string name="auth_login">Log In</string>
+    <string name="auth_register">Create Account</string>
+    <string name="auth_email">Email address</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_full_name">Full name</string>
+    <string name="auth_city">City</string>
+    <string name="auth_state">State</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_reset_sent">If an account exists for that email, a password reset link has been sent.</string>
+    <string name="auth_verify_email_notice">Account created! Please check your email inbox to verify your address before signing in (if email verification is enabled in Supabase).</string>
+    <string name="auth_logout">Log Out</string>
+    <string name="auth_delete_account">Delete Account</string>
+    <string name="auth_delete_confirm">This permanently deletes your profile, listings, favourites, and chat participation. This cannot be undone.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_my_listings">My Listings</string>
+    <string name="profile_favourites">Favourites</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_settings">Settings &amp; Free Limits</string>
+    <string name="profile_tab_active">Active</string>
+    <string name="profile_tab_sold">Sold</string>
+    <string name="profile_tab_drafts">Drafts</string>
+    <string name="profile_mark_sold">Mark as Sold</string>
+    <string name="profile_reactivate">Reactivate</string>
+    <string name="profile_member_since">Member since %1$s</string>
+    <string name="profile_phone_optional">Phone number (optional)</string>
+    <string name="profile_show_phone">Allow buyers to call my phone number</string>
+    <string name="profile_bio">Short bio (optional)</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">You are all caught up.</string>
+    <string name="notifications_mark_all_read">Mark all read</string>
+    <string name="dark_mode">Dark mode</string>
+</resources>

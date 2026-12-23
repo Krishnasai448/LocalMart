@@ -1,0 +1,6 @@
+{
+  "name": "LocalMart",
+  "description": "Free neighborhood buy and sell marketplace powered by Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
